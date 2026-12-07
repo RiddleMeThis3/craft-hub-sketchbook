@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "name": "Sketchbook",
+  "kind": "app",
+  "category": "design",
+  "summary": "A starter illustration app for Craft Hub.",
+  "description": "Explore the Sketchbook canvas and the sample contribution workflow.",
+  "project_url": "https://github.com/RiddleMeThis3/craft-hub-sketchbook",
+  "icon_url": "https://craft.ing/art/shapes.webp",
+  "gallery_urls": [
+    "https://craft.ing/art/studio.webp"
+  ],
+  "highlights": [
+    {
+      "title": "Canvas workspace",
+      "body": "Start a sketch with sample canvas settings."
+    }
+  ],
+  "resources": [
+    {
+      "kind": "documentation",
+      "title": "Contribution guide",
+      "url": "https://github.com/RiddleMeThis3/craft-hub-sketchbook/blob/main/docs/contributing.md"
+    }
+  ],
+  "version": "1.0.0",
+  "tags": [
+    "illustration",
+    "design"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "community_links": {
+    "github": "https://github.com/RiddleMeThis3/craft-hub-sketchbook/discussions"
+  }
+}
